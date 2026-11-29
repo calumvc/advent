@@ -122,8 +122,6 @@ def floorplan(reds: list[coord], edges: list[edge]) -> float:
     r = sort_rects(rects)
 
     for r in rects:
-        if r.area > 1429999999:
-            continue
         print(f"New rect -> {r.area}")
 
         if r.area <= largest:
@@ -149,7 +147,7 @@ def floorplan(reds: list[coord], edges: list[edge]) -> float:
         if bad == True:
             continue
 
-        for m in range(r.tl.y + 1, r.br.y - 1): # the row above the bottom row
+        for m in range(r.tl.y + 1, r.br.y - 1):
             if ray_cast(coord(r.tl.x + 1, m), r) == False:
                 bad = True
                 break
@@ -157,7 +155,7 @@ def floorplan(reds: list[coord], edges: list[edge]) -> float:
         if bad == True:
             continue
 
-        for n in range(r.tr.y + 1, r.br.y - 1): # the row above the bottom row
+        for n in range(r.tr.y + 1, r.br.y - 1):
             if ray_cast(coord(r.tr.x - 1, n), r) == False:
                 bad = True
                 break

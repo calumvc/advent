@@ -9,7 +9,7 @@ import(
 
 func main(){
 
-	f, err := os.Open("input.txt")
+	f, err := os.Open("puzzle.txt")
 	if err != nil {
 		fmt.Printf("GG")
 	}

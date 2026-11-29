@@ -3,7 +3,7 @@
 
 def getNumbers():
     numberArray = []
-    f = open("imput.txt","r")
+    f = open("puzzle.txt","r")
     for line in f:
         numberArray.append(int(line.rstrip("\n")))
     f.close
