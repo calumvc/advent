@@ -67,4 +67,3 @@ File.read!("puzzle")
 |> IO.puts
 
 # 2483 too high
-# 1353
